@@ -1,0 +1,14 @@
+[
+  {"query":"How should I handle rate limiting and service unavailable responses?","gold":"N01"},
+  {"query":"B-tree access for a customer and timestamp ordering","gold":"N02"},
+  {"query":"Prevent charging someone twice after a repeated submission","gold":"N03"},
+  {"query":"Remove stale cache data when the underlying value changes","gold":"N04"},
+  {"query":"Keep source page references when splitting long articles","gold":"N05"},
+  {"query":"Does a high cosine score mean the answer is probably correct?","gold":"N06"},
+  {"query":"Avoid accepting unlimited jobs when workers are slow","gold":"N07"},
+  {"query":"Prevent access tokens and passwords from leaking into diagnostic output","gold":"N08"},
+  {"query":"Simulate dependency timeouts and verify no state change","gold":"N09"},
+  {"query":"Why monitor p95 request duration rather than only average?","gold":"N10"},
+  {"query":"Roll out a new database column without breaking older services","gold":"N11"},
+  {"query":"Compare search quality using fixed relevance judgments and MRR","gold":"N12"}
+]

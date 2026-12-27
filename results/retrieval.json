@@ -1,0 +1,1058 @@
+{
+  "command": "python evaluate.py",
+  "environment": {
+    "timestamp": "2026-12-27T09:31:01+00:00",
+    "python": "3.11.18",
+    "os": "Windows",
+    "cpu_count": 16,
+    "torch_threads": "1",
+    "packages": {
+      "torch": "2.16.0+cpu",
+      "sentence-transformers": "5.7.0",
+      "numpy": "2.4.6"
+    },
+    "note": "Developer laptop that was also running other work; latencies are indicative only."
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2 (learned embeddings)",
+  "corpus": {
+    "documents": 39,
+    "chunks": 40,
+    "authored": true
+  },
+  "parameters_tuned_on_these_queries": false,
+  "mean_query_word_overlap_with_gold": {
+    "original": 0.4,
+    "paraphrase": 0.063
+  },
+  "metrics": {
+    "keyword coverage": {
+      "original": {
+        "recall@1": 0.8333333333333334,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9166666666666666,
+        "queries": 12
+      },
+      "paraphrase": {
+        "recall@1": 0.16666666666666666,
+        "recall@3": 0.23333333333333334,
+        "recall@5": 0.26666666666666666,
+        "mrr": 0.20833333333333334,
+        "queries": 30
+      },
+      "all": {
+        "recall@1": 0.35714285714285715,
+        "recall@3": 0.4523809523809524,
+        "recall@5": 0.47619047619047616,
+        "mrr": 0.4107142857142857,
+        "queries": 42
+      }
+    },
+    "BM25": {
+      "original": {
+        "recall@1": 0.9166666666666666,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9583333333333334,
+        "queries": 12
+      },
+      "paraphrase": {
+        "recall@1": 0.2,
+        "recall@3": 0.26666666666666666,
+        "recall@5": 0.26666666666666666,
+        "mrr": 0.2308080808080808,
+        "queries": 30
+      },
+      "all": {
+        "recall@1": 0.40476190476190477,
+        "recall@3": 0.47619047619047616,
+        "recall@5": 0.47619047619047616,
+        "mrr": 0.4386724386724386,
+        "queries": 42
+      }
+    },
+    "hashed vectors (not semantic)": {
+      "original": {
+        "recall@1": 0.9166666666666666,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9583333333333334,
+        "queries": 12
+      },
+      "paraphrase": {
+        "recall@1": 0.23333333333333334,
+        "recall@3": 0.26666666666666666,
+        "recall@5": 0.3333333333333333,
+        "mrr": 0.298720608356046,
+        "queries": 30
+      },
+      "all": {
+        "recall@1": 0.42857142857142855,
+        "recall@3": 0.47619047619047616,
+        "recall@5": 0.5238095238095238,
+        "mrr": 0.4871813869209853,
+        "queries": 42
+      }
+    },
+    "MiniLM semantic": {
+      "original": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "queries": 12
+      },
+      "paraphrase": {
+        "recall@1": 0.8666666666666667,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9277777777777777,
+        "queries": 30
+      },
+      "all": {
+        "recall@1": 0.9047619047619048,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9484126984126985,
+        "queries": 42
+      }
+    }
+  },
+  "median_search_ms": {
+    "keyword coverage": 4.61,
+    "BM25": 6.07,
+    "hashed vectors (not semantic)": 4.39,
+    "MiniLM semantic": 81.19
+  },
+  "index_build_seconds": 79.21,
+  "unchanged_resync": {
+    "ms": 56.5,
+    "summary": "added 0, updated 0, removed 0, unchanged 27, errors 0"
+  },
+  "per_query": [
+    {
+      "set": "original",
+      "query": "How should I handle rate limiting and service unavailable responses?",
+      "gold": "N01",
+      "query_word_overlap_with_gold": 0.167,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N01"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N01"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N01"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N01"
+      }
+    },
+    {
+      "set": "original",
+      "query": "B-tree access for a customer and timestamp ordering",
+      "gold": "N02",
+      "query_word_overlap_with_gold": 0.333,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N02"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N02"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N02"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N02"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Prevent charging someone twice after a repeated submission",
+      "gold": "N03",
+      "query_word_overlap_with_gold": 0.667,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N03"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N03"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N03"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N03"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Remove stale cache data when the underlying value changes",
+      "gold": "N04",
+      "query_word_overlap_with_gold": 0.286,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N04"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N04"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N04"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N04"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Keep source page references when splitting long articles",
+      "gold": "N05",
+      "query_word_overlap_with_gold": 0.429,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N05"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N05"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N05"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N05"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Does a high cosine score mean the answer is probably correct?",
+      "gold": "N06",
+      "query_word_overlap_with_gold": 0.286,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N06"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N06"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N06"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N06"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Avoid accepting unlimited jobs when workers are slow",
+      "gold": "N07",
+      "query_word_overlap_with_gold": 0.833,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N07"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N07"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N07"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N07"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Prevent access tokens and passwords from leaking into diagnostic output",
+      "gold": "N08",
+      "query_word_overlap_with_gold": 0.125,
+      "keyword coverage": {
+        "gold_rank": 2,
+        "top": "N07"
+      },
+      "BM25": {
+        "gold_rank": 2,
+        "top": "N07"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N08"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N08"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Simulate dependency timeouts and verify no state change",
+      "gold": "N09",
+      "query_word_overlap_with_gold": 0.429,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N09"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N09"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N09"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N09"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Why monitor p95 request duration rather than only average?",
+      "gold": "N10",
+      "query_word_overlap_with_gold": 0.625,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N10"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N10"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N10"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N10"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Roll out a new database column without breaking older services",
+      "gold": "N11",
+      "query_word_overlap_with_gold": 0.333,
+      "keyword coverage": {
+        "gold_rank": 2,
+        "top": "N08"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N11"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 2,
+        "top": "N08"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N11"
+      }
+    },
+    {
+      "set": "original",
+      "query": "Compare search quality using fixed relevance judgments and MRR",
+      "gold": "N12",
+      "query_word_overlap_with_gold": 0.286,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N12"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N12"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N12"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N12"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "my bread culture smells tangy, how often should I give it food",
+      "gold": "sourdough-starter",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "freezing-food"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "freezing-food"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 15,
+        "top": "git-undo"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "sourdough-starter"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "blade no longer cuts cleanly, what routine stops that",
+      "gold": "knife-care",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N11"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N11"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 19,
+        "top": "N11"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "knife-care"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "how much liquid to cook basmati in a pan",
+      "gold": "rice-ratio",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N05"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N05"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 27,
+        "top": "N05"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "rice-ratio"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "keeping extra dinner for next month",
+      "gold": "freezing-food",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "budget-method"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "knife-care"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 24,
+        "top": "knife-care"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "freezing-food"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "why are the bottoms of my homegrown fruit turning black and cracking",
+      "gold": "tomato-watering",
+      "query_word_overlap_with_gold": 0.167,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "tomato-watering"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "tomato-watering"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "tomato-watering"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "tomato-watering"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "indoor greenery has outgrown its container",
+      "gold": "repotting",
+      "query_word_overlap_with_gold": 0.2,
+      "keyword coverage": {
+        "gold_rank": 4,
+        "top": "bike-chain"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "repotting"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 4,
+        "top": "db-backups"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 2,
+        "top": "composting"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "turning kitchen scraps into soil",
+      "gold": "composting",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N07"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N07"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 23,
+        "top": "N02"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "composting"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "two wheeler drivetrain is squeaking after rain",
+      "gold": "bike-chain",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N06"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N06"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 8,
+        "top": "running-plan"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "bike-chain"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "water keeps trickling from the spout when it is closed",
+      "gold": "leaky-tap",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "tomato-watering"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "tomato-watering"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 17,
+        "top": "tomato-watering"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "leaky-tap"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "the ceiling fire warning gadget keeps beeping",
+      "gold": "smoke-alarm",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "tomato-watering"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "tomato-watering"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 26,
+        "top": "tomato-watering"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "smoke-alarm"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "internet is weak in the back bedroom",
+      "gold": "router-reset",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "moving-house"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "sleep-routine"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 26,
+        "top": "sleep-routine"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "router-reset"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "protect my logins from being taken over",
+      "gold": "password-manager",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": null
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": null
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 14,
+        "top": "db-backups"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "password-manager"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "make sure holiday pictures are not lost if my handset dies",
+      "gold": "phone-backup",
+      "query_word_overlap_with_gold": 0.222,
+      "keyword coverage": {
+        "gold_rank": 2,
+        "top": "moving-house"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "phone-backup"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 3,
+        "top": "N06"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "phone-backup"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "I lie awake at night and feel tired all day",
+      "gold": "sleep-routine",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "jet-lag"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "jet-lag"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 34,
+        "top": "jet-lag"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "sleep-routine"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "neck aches from sitting in front of a monitor",
+      "gold": "desk-posture",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": null
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": null
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 13,
+        "top": "leaky-tap"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "desk-posture"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "beginner schedule for building cardio stamina",
+      "gold": "running-plan",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": null
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": null
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 15,
+        "top": "meeting-notes"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "running-plan"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "where does my salary disappear to and how can I put some aside",
+      "gold": "budget-method",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N04"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N04"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 22,
+        "top": "N04"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "budget-method"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "what goes in hand luggage for a short flight",
+      "gold": "packing-list",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "connection-pool"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "knife-care"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 19,
+        "top": "knife-care"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "packing-list"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "feeling groggy after flying across the world",
+      "gold": "jet-lag",
+      "query_word_overlap_with_gold": 0.2,
+      "keyword coverage": {
+        "gold_rank": 3,
+        "top": "N05"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "jet-lag"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "jet-lag"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "jet-lag"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "our team calls drag on and nothing gets decided",
+      "gold": "meeting-notes",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": null
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": null
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "meeting-notes"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 2,
+        "top": "feature-flags"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "how to give colleagues useful feedback on their changes",
+      "gold": "code-review",
+      "query_word_overlap_with_gold": 0.333,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "code-review"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "code-review"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "code-review"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "code-review"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "I accidentally wiped out my latest work in version control",
+      "gold": "git-undo",
+      "query_word_overlap_with_gold": 0.143,
+      "keyword coverage": {
+        "gold_rank": 6,
+        "top": "N07"
+      },
+      "BM25": {
+        "gold_rank": 11,
+        "top": "N07"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 10,
+        "top": "N07"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "git-undo"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "app stalls because too many sessions to the data store are opened",
+      "gold": "connection-pool",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N02"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N03"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 10,
+        "top": "N08"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "connection-pool"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "turn on a new capability for only a few people at first",
+      "gold": "feature-flags",
+      "query_word_overlap_with_gold": 0.286,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "feature-flags"
+      },
+      "BM25": {
+        "gold_rank": 3,
+        "top": "jet-lag"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "feature-flags"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "feature-flags"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "learning from an outage without pointing fingers",
+      "gold": "incident-writeup",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N08"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N08"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 38,
+        "top": "jet-lag"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 3,
+        "top": "moving-house"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "utilities and forwarding post when relocating",
+      "gold": "moving-house",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": null
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": null
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 5,
+        "top": "packing-list"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "moving-house"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "customer got billed double because they clicked submit again",
+      "gold": "N03",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N02"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "N02"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 13,
+        "top": "N02"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N03"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "old values keep being served after I save an edit",
+      "gold": "N04",
+      "query_word_overlap_with_gold": 0.0,
+      "keyword coverage": {
+        "gold_rank": null,
+        "top": "N08"
+      },
+      "BM25": {
+        "gold_rank": null,
+        "top": "leaky-tap"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 33,
+        "top": "sleep-routine"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N04"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "sensitive credentials showing up in our server printouts",
+      "gold": "N08",
+      "query_word_overlap_with_gold": 0.143,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N08"
+      },
+      "BM25": {
+        "gold_rank": 1,
+        "top": "N08"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N08"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 2,
+        "top": "password-manager"
+      }
+    },
+    {
+      "set": "paraphrase",
+      "query": "changing a table structure with no downtime",
+      "gold": "N11",
+      "query_word_overlap_with_gold": 0.2,
+      "keyword coverage": {
+        "gold_rank": 1,
+        "top": "N11"
+      },
+      "BM25": {
+        "gold_rank": 2,
+        "top": "running-plan"
+      },
+      "hashed vectors (not semantic)": {
+        "gold_rank": 1,
+        "top": "N11"
+      },
+      "MiniLM semantic": {
+        "gold_rank": 1,
+        "top": "N11"
+      }
+    }
+  ]
+}

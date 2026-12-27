@@ -40,7 +40,7 @@ class ImporterTests(unittest.TestCase):
 
     def test_invalid_inputs_raise_readable_errors(self):
         cases = {"e.md": "---\ntitle: x\n---\n", "o.json": "{}", "x.json": "[{\"id\": \"1\"}]",
-                 "s.json": "[", "f.md": "---\nnocolon\n---\nbody", "p.pdf": "not a pdf", "i.csv": "a,b"}
+                 "s.json": "[", "d.json": "[" * 100_000, "f.md": "---\nnocolon\n---\nbody", "p.pdf": "not a pdf", "i.csv": "a,b"}
         for name, content in cases.items():
             with self.subTest(name), self.assertRaises(ValueError):
                 load_file(self.write(name, content))

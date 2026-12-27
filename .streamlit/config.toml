@@ -1,0 +1,6 @@
+# Localhost only: the app reads local files and runs local models, with no login.
+[server]
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false

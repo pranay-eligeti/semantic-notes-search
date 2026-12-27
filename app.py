@@ -74,15 +74,18 @@ if area.strip():
         st.warning("Metadata filter must look like key=value; ignoring it.")
 
 if query.strip():
-    for column, mode in zip(st.columns(2), LABELS):
-        column.subheader(LABELS[mode])
-        results = index.search(query, top_k, tags, where, mode)
-        if not results:
-            column.write("No matches.")
-        for result in results:
-            page = f" (page {result.page})" if result.page else ""
-            column.markdown(f"**{result.title}**{page}  \n`{result.doc_id}` | score {result.score:.3f} | "
-                            f"{', '.join(result.tags)}")
-            column.caption(result.excerpt)
-    st.caption("Scores rank results within one method. They are not probabilities and are not comparable across methods.")
+    try:
+        for column, mode in zip(st.columns(2), LABELS):
+            column.subheader(LABELS[mode])
+            results = index.search(query, top_k, tags, where, mode)
+            if not results:
+                column.write("No matches.")
+            for result in results:
+                page = f" (page {result.page})" if result.page else ""
+                column.markdown(f"**{result.title}**{page}  \n`{result.doc_id}` | score {result.score:.3f} | "
+                                f"{', '.join(result.tags)}")
+                column.caption(result.excerpt)
+        st.caption("Scores rank results within one method. They are not probabilities and are not comparable across methods.")
+    except (OSError, ValueError, RuntimeError) as exc:
+        st.error(str(exc))
 index.close()

@@ -57,6 +57,8 @@ def _from_json(path: Path, raw: str) -> list[Document]:
         rows = json.loads(raw)
     except json.JSONDecodeError as exc:
         raise ValueError(f"invalid JSON ({exc.msg}, line {exc.lineno})") from exc
+    except RecursionError as exc:
+        raise ValueError("invalid JSON (nested too deeply)") from exc
     if not isinstance(rows, list):
         raise ValueError("JSON must be a list of note objects")
     documents = []
